@@ -1,1 +1,1 @@
-Welcome to the OCT-Converter wiki!
+This wiki preserves the [UOCTE wiki](https://bitbucket.org/uocte/uocte/wiki/Home) that was sunset in April 2026.
